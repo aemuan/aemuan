@@ -1,37 +1,80 @@
 # 👋 Hi, I'm Angie!
-## Founder of AI with Angie
-I'm passionate about helping Africans learn and use Artificial Intelligence to solve real-world problems, build careers, and create opportunities.
-🎓 B.Sc. in Agricultural Economics & Extension Services
-## 🚀 Currently Learning
-- Artificial Intelligence
-- Prompt Engineering
-- AI Automation
-- Make.com
-- GitHub
-- AI Agents
+
+# 🌍 Founder of AI with Angie
+
+I help Africans understand and use Artificial Intelligence to learn faster, build careers, grow businesses, and create opportunities.
+
+🎓 B.Sc. Agricultural Economics & Extension Services  
+🇳🇬 Based in Nigeria  
+🤖 AI Educator | AI Automation Learner | Prompt Engineer
+
+---
+
+## 🚀 Current Focus
+
+- 🤖 Artificial Intelligence
+- ⚡ AI Automation (Make.com)
+- 💬 Prompt Engineering
+- 🧠 AI Agents
+- 🌾 Agriculture + AI
+- 🌍 Building AI with Angie
+
+---
+
 ## 🌱 My Mission
-To make AI simple, practical, and accessible for everyone through **AI with Angie**.
-## 🛠️ Tools
+
+My mission is to make Artificial Intelligence simple, practical, and accessible for every African.
+
+Through **AI with Angie**, I create content, tutorials, and AI solutions that help people:
+- Get jobs
+- Learn new skills
+- Increase productivity
+- Build businesses
+- Prepare for the future with AI
+
+---
+
+## 🛠 Tech & Tools
+
 - ChatGPT
 - Make.com
 - GitHub
 - Google Workspace
 - Canva
 - CapCut
-## 📫 Connect with Me
-- LinkedIn
-- X (Twitter)
-- YouTube: AI with Angie
-> **Helping Africa grow through Artificial Intelligence, one person at a time.**
-<!--
-**aemuan/aemuan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-Here are some ideas to get you started:
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Microsoft Office
+
+---
+
+## 📂 Current Projects
+
+- 🤖 AI with Angie
+- ⚙️ AI Automation Workflows
+- 🌾 Agriculture + AI
+- 📚 AI Learning Resources
+- 💡 Prompt Engineering Library
+
+---
+
+## 🎯 2026 Goals
+
+- Build Africa's most trusted AI education brand
+- Teach over 100,000 people how to use AI
+- Create practical AI automations
+- Speak at AI and technology events
+- Build AI solutions for agriculture and education
+
+---
+
+## 📫 Connect With Me
+
+🔗 LinkedIn: *www.linkedin.com/in/
+emuan-angela)*
+
+🐦 X (Twitter): *(https://x.com/Angela_EhiM1)*
+
+▶️ YouTube: **https://www.youtube.com/channel/UCUngFmaHrDGmSIGqRyVo9Kw**
+
+---
+
+> **"Helping Africa grow through Artificial Intelligence, one person at a time."** 🌍🤖
